@@ -270,3 +270,7 @@ Made with ❤️ as a Final Year Data Analytics Project
 ![Visitors](https://img.shields.io/badge/Visitors-Welcome-E50914?style=flat-square)
 
 </div>
+
+---
+
+[![CI](https://github.com/abdussatarkhan/Netflix-Content-Catalog-Analysis-2008-2021-/actions/workflows/ci.yml/badge.svg)](https://github.com/abdussatarkhan/Netflix-Content-Catalog-Analysis-2008-2021-/actions/workflows/ci.yml)
